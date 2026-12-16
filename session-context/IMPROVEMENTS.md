@@ -165,7 +165,7 @@ Example:
 
 ## 📝 改动清单
 
-修改文件: `/Users/yunqiroot/.cc-switch/skills/session-context/SKILL.md`
+修改文件: `session-context/SKILL.md`
 
 1. ✅ 补充 Session Timeline 颗粒度规则 + 类型标记
 2. ✅ 拆分文件/命令/状态为独立维度，各含格式规范
