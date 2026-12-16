@@ -1,0 +1,6 @@
+* text=auto eol=lf
+
+# 锁定快照和构建产物按字节校验，不进行换行转换。
+assets/douyin-chat-adapter/upstream/** -text
+assets/douyin-chat-adapter/vendor/** -text
+assets/douyin-chat-adapter/bundle/** -text

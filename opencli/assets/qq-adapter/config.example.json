@@ -1,0 +1,6 @@
+{
+  "base": "http://127.0.0.1:5700",
+  "token": "",
+  "timezone": "auto",
+  "timeoutMs": 15000
+}

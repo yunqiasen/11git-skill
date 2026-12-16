@@ -1,0 +1,18 @@
+完整抖音适配器：第三方来源与修改说明
+
+内容采集与下载核心：TikTokDownloader / DouK-Downloader 5.8
+来源：https://github.com/JoeanAmier/TikTokDownloader
+固定提交：473c90ff70c663cfb69310fff2b8d5192f200661
+许可证：GNU General Public License v3.0，副本随 vendor/tiktokdownloader/license 提供
+对应源码：vendor/tiktokdownloader/src 与相关 locale、依赖及构建元数据
+原始文件摘要：vendor/origin.json
+
+本适配器增加无交互命令桥接、范围选择、媒体级完成检查与恢复、图集合成及可追溯评论清洗；这些集成与组合派生部分遵循 GPL-3.0。不得用子进程边界宣称免除对应源码与许可证义务
+
+构建时仅对内核默认运行目录施加隔离补丁，防止向随包源码写入 Volume；原始 vendor 快照保持不改。已应用补丁的理由及前后摘要见 vendor/applied-patches.json
+
+内核的部分签名代码保留原作者 Evil0ctal 的 Apache-2.0 声明，完整许可证副本另附 licenses/Apache-2.0.txt。原有各文件的版权、声明和许可内容保持不变
+
+OpenCLI 官方核心不包含在本适配器中，也未修改；其官方发行包和原有独立适配器的许可证不因本集成被重新标注
+
+本说明不代替平台访问许可或作品著作权授权。仅使用当前账号有权访问和保存的内容，不绕过登录、验证码、付费或权限限制

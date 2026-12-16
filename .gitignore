@@ -1,0 +1,10 @@
+/content-extract-pro/
+/content-extract-pro/**
+.DS_Store
+__pycache__/
+*.py[cod]
+*.log
+logs/
+.venv/
+venv/
+node_modules/

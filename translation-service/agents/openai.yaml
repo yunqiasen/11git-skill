@@ -1,0 +1,4 @@
+interface:
+  display_name: "Translation Service"
+  short_description: "多渠道翻译路由、格式保护与批量调度"
+  default_prompt: "Use $translation-service to route a file or text through the right translation channel with format protection"

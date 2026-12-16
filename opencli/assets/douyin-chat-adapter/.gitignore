@@ -1,0 +1,15 @@
+# 运行时与构建缓存
+__pycache__/
+*.py[cod]
+node_modules/
+.venv/
+output/
+data/
+*.log
+
+# 敏感配置
+.env
+*.session
+
+# 系统文件
+.DS_Store

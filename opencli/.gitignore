@@ -1,0 +1,35 @@
+# 开发缓存与隔离依赖
+.ace-tool/
+.claude/worktrees/
+/tests/douyin-integration/live-validation/
+/tests/douyin-integration/dist/
+/tests/douyin-integration/checks/*.json
+/tests/v2-migration/
+/assets/douyin-chat-adapter/.bundle-build-*/
+/assets/douyin-chat-adapter/tests/抖音集成 tests-*/
+/assets/douyin-chat-adapter/tests/.installer-runtime-*/
+/assets/douyin-chat-adapter/tests/.release-safety-*/
+.DS_Store
+evals/
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+venv/
+
+# 本机运行产物
+/.opencli/
+/downloads/
+/output/
+/Volume/
+*.log
+
+# 本机凭据
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+/qq-napcat.json
+/cookies.json
+/cookies.txt

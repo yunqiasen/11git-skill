@@ -1,0 +1,7 @@
+{
+  "src/custom/internal.py": {
+    "reason": "运行数据隔离到目标用户状态目录，不写入随包源码",
+    "source_sha256": "a52ed0a3b92533c4677b30bd16a45afae1dfb48a5e1b2efd0b8b4a5bc9683d5f",
+    "patched_sha256": "ac02981a899d609add2e039c99eccb6b9aa3bdac2e0ca3ed5068a0d633da347f"
+  }
+}
