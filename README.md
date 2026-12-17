@@ -6,7 +6,6 @@
 
 | Skill | 简介 | 主要适用场景 |
 | --- | --- | --- |
-| [`huashu-md-html`](./huashu-md-html/SKILL.md) | Markdown / HTML / DOCX 多向文档流水线（支持 markitdown、Pandoc 多主题模板、html-to-markdown、python-docx） | 文件或网页转 Markdown、Markdown 生成定制 HTML 或出版级 DOCX |
 | [`mining-session-skills`](./mining-session-skills/SKILL.md) | 从已导出的 Claude Code / Codex 会话中挖掘高频摩擦点，提炼可复用 Skill 方案 | 会话复盘、判断新建/更新/复用 Skill |
 | [`opencli`](./opencli/SKILL.md) | OpenCLI 适配器调度与安装指南（覆盖抖音作品/评论/群聊、QQ/NapCat、Telegram、微信公众号/视频号、Browser Bridge） | 通过 OpenCLI 采集多平台数据或维护适配器 |
 | [`session-context`](./session-context/SKILL.md) | 高信息密度、跨客户端（Claude Code / Codex）的会话交接摘要生成器 | 压缩上下文、保存检查点、跨会话无缝续接 |
@@ -26,4 +25,4 @@
 ## 许可证
 
 - 本仓库整体及原创内容采用 [GNU AGPL-3.0](./LICENSE) 协议：任何修改、再分发或作为网络服务提供衍生版本，均须保留版权与许可声明，并以相同协议公开完整源代码。
-- 仓库内收录的部分第三方 Skill 或上游组件（如 `huashu-md-html`、`opencli` 内置上游模块等）仍遵循其目录内各自声明的原始开源许可证。
+- 仓库内收录的部分第三方上游组件（如 `opencli` 内置上游模块等）仍遵循其目录内各自声明的原始开源许可证。

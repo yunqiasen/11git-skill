@@ -3,7 +3,7 @@
 ## 1. 仓库定位与收录边界
 
 - 本仓库是**公开仓库**，用于托管个人自研、深度二开或需固定版本的 Agent Skill（面向 Codex / Claude Code / OpenClaw）。
-- **不重复收录官方/市场活跃维护的 Skill**：如 `lark-doc`、`lark-shared`、`ui-ux-pro-max`、`skill-vetter`、`pua` 等已有上游持续维护的 Skill，统一通过 Magpie Library 订阅原仓库，不纳入本仓库自行维护。
+- **不重复收录官方/市场活跃维护的 Skill**：如 `lark-doc`、`lark-shared`、`ui-ux-pro-max`、`skill-vetter`、`pua`、`huashu-md-html` 等已有上游持续维护的 Skill，统一通过 Magpie Library 订阅原仓库，不纳入本仓库自行维护。
 - 每个一级目录对应一个独立 Skill，必须包含 `SKILL.md`；不创建指向仓库外部的软链接。
 
 ## 2. 开发与提交红线
@@ -44,4 +44,3 @@
 | `skill-creator-full` | 二开 / 工具套件 | `../agent/skill-creator-full`（可选参考） | 覆盖 Skill 创建、评测（`eval-viewer`）与描述优化；注意勿提交 `scripts/__pycache__/` 与临时 eval 产物。 |
 | `smart-search-cli` | 自研 / 二开（外部开发 → 单向导入） | `../search/smartsearch/skills/smart-search-cli` | 配套本地 `smart-search` CLI 的检索与调研 Skill；外部改完后按 4 步流覆盖导入，勿混入本机配置、API Key 或临时输出文件。 |
 | `translation-service` | 自研（仓库内直改） | 本仓库内直接维护 | 多渠道翻译路由（DeepLX / GoogleTrans / SiliconFlow）与格式/术语保护；禁止提交真实 API Key、`.env` 及 `__pycache__`。 |
-| `huashu-md-html` | 留存参考 / 按需二开 | 上游 `alchaincyf/huashu-md-html`（MIT） | Markdown / HTML / DOCX 多向流水线；`examples/output/*.html` 中的样式表引用需保持相对路径 `../../templates/<theme>/theme.css`。 |
