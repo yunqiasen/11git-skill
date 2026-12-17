@@ -11,6 +11,7 @@
 | [`opencli`](./opencli/SKILL.md) | OpenCLI 适配器调度与安装指南（覆盖抖音作品/评论/群聊、QQ/NapCat、Telegram、微信公众号/视频号、Browser Bridge） | 通过 OpenCLI 采集多平台数据或维护适配器 |
 | [`session-context`](./session-context/SKILL.md) | 高信息密度、跨客户端（Claude Code / Codex）的会话交接摘要生成器 | 压缩上下文、保存检查点、跨会话无缝续接 |
 | [`skill-creator-full`](./skill-creator-full/SKILL.md) | Skill 创建、封装、评估（eval / benchmark）与触发描述优化全流程工具 | 从零编写 Skill、将项目/MCP 封装为 Skill、优化触发率 |
+| [`smart-search-cli`](./smart-search-cli/SKILL.md) | 本地 `smart-search` CLI 检索与深度调研指南（支持全网/新闻搜索、URL 正文抓取、API 文档检索、社媒帖子/评论/字幕与趋势分析） | 实时联网搜索、资料与官方文档查证、多平台内容与深度调研 |
 | [`translation-service`](./translation-service/SKILL.md) | 中英双向多渠道翻译路由（DeepLX / GoogleTrans / SiliconFlow），支持长文本分段与格式/术语保护 | 翻译 Markdown、YAML、HTML、文档正文及批量文件 |
 
 ## 使用方式

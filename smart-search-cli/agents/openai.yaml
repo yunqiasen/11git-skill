@@ -1,0 +1,4 @@
+interface:
+  display_name: "Smart Search CLI"
+  short_description: "Web research, captions and evidence summaries via CLI"
+  default_prompt: "Use $smart-search-cli to choose the right CLI workflow and answer this question with source evidence."

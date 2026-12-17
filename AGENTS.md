@@ -42,5 +42,6 @@
 | `session-context` | 自研 / 持续迭代 | `../agent/session相关技能/session-context`（可选参考） | 高信息密度跨端（Claude Code / Codex）会话交接 Skill；注意文档示例不保留本机绝对路径。 |
 | `mining-session-skills` | 自研 / 配合工具链 | `../agent/session相关技能/mining-session-skills`（可选参考） | 基于导出的会话 Markdown 挖掘高频摩擦点并提炼 Skill；迭代脚本时同步跑 `scripts/test_extract_session_signals.py`。 |
 | `skill-creator-full` | 二开 / 工具套件 | `../agent/skill-creator-full`（可选参考） | 覆盖 Skill 创建、评测（`eval-viewer`）与描述优化；注意勿提交 `scripts/__pycache__/` 与临时 eval 产物。 |
+| `smart-search-cli` | 自研 / 二开（外部开发 → 单向导入） | `../search/smartsearch/skills/smart-search-cli` | 配套本地 `smart-search` CLI 的检索与调研 Skill；外部改完后按 4 步流覆盖导入，勿混入本机配置、API Key 或临时输出文件。 |
 | `translation-service` | 自研（仓库内直改） | 本仓库内直接维护 | 多渠道翻译路由（DeepLX / GoogleTrans / SiliconFlow）与格式/术语保护；禁止提交真实 API Key、`.env` 及 `__pycache__`。 |
 | `huashu-md-html` | 留存参考 / 按需二开 | 上游 `alchaincyf/huashu-md-html`（MIT） | Markdown / HTML / DOCX 多向流水线；`examples/output/*.html` 中的样式表引用需保持相对路径 `../../templates/<theme>/theme.css`。 |
